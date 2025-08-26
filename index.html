@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tic‑Tac‑Toe • Easy/Medium/Hard (Minimax)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <section class="card controls">
+            <div class="title">
+                <div class="logo">TTT</div>
+                <div>
+                    <h1>Tic‑Tac‑Toe</h1>
+                    <div class="muted">Play vs AI • Easy | Medium | Hard (Unbeatable)</div>
+                </div>
+            </div>
+            <div class="group">
+                <h3>Game Settings</h3>
+                <div class="row">
+                    <label class="badge">
+                        <span class="dot"></span>
+                        <span>Difficulty</span>
+                    </label>
+                    <select id="difficulty">
+                        <option value="easy">Easy (Random)</option>
+                        <option value="medium">Medium (Smart)</option>
+                        <option value="hard" selected>Hard (Minimax)</option>
+                    </select>
+                    <button id="newGame" class="btn primary">New Game</button>
+                </div>
+                <div class="row" style="margin-top:10px">
+                    <button id="playX" class="btn">You Play X</button>
+                    <button id="playO" class="btn">You Play O</button>
+                    <button id="resetScores" class="btn">Reset Scores</button>
+                </div>
+            </div>
+            <div class="group">
+                <h3>Scoreboard</h3>
+                <div class="score">
+                    <div class="pill"><small>You</small><span id="scoreYou">0</span></div>
+                    <div class="pill"><small>Draw</small><span id="scoreDraw">0</span></div>
+                    <div class="pill"><small>AI</small><span id="scoreAI">0</span></div>
+                </div>
+            </div>
+            <footer>Made with <a href="#">HTML</a>, <a href="#">CSS</a>, and <a href="#">JavaScript</a></footer>
+        </section>
+
+        <section class="card board-wrap">
+            <div class="board" id="board"></div>
+            <div class="legend">
+                <div class="tag"><span class="win">Win</span> • <span class="loss">Loss</span> • <span
+                        class="draw">Draw</span></div>
+            </div>
+            <div class="status">
+                <div class="msg" id="statusMsg">Your move…</div>
+            </div>
+        </section>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+   <script src="script.js"></script>
+</body>
+
+</html>
